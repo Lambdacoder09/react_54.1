@@ -1,21 +1,18 @@
-import React from 'react';
-import Header from './head.jsx';
 
+import './App.css'
+import Header1 from './components/Header.jsx'
+import MainBody from './components/Mainbody.jsx'
+import Footer from './components/Footer.jsx'
 function App() {
+
   return (
-    <>
-      <Header />
-      <main className="flex-grow container mx-auto px-4 py-8">
-        <h1 className="text-3xl font-bold mb-4">Welcome to My App</h1>
-        <p className="text-lg">This is a simple React application with a responsive header and footer.</p>
-      </main>
-      <footer className="bg-gray-800 text-white py-4">
-        <div className="container mx-auto px-4 text-center">
-          &copy; 2024 My App. All rights reserved.
-        </div>
-      </footer>
+    <> <div className="flex flex-col h-screen">
+      <Header1 />
+      <MainBody className="flex-grow " />
+      <Footer />
+      </div>
     </>
-  );
+  )
 }
 
-export default App;
+export default App
